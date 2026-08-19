@@ -914,3 +914,5 @@
 .set AnipBootAnimStarted,										0x8017CDC8
 
 .set FscInvalidateDevice,										0x8006EB20
+
+.set ExCallThreadNotificationRoutines,                          0x80065BE8

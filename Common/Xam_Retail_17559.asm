@@ -1636,3 +1636,5 @@
 .set xam_00000B46,                                               0x8168af28	# 2886
 .set xam_00000B48,                                               0x816d85a0	# 2888
 .set XamVerifyXSignerSignature,                                  0x816e2a58	# 2890
+
+.set XamInactivitySetDetectionTaskPeriod,                        0x81964c78
